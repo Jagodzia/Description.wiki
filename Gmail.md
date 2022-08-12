@@ -1,4 +1,3 @@
-# Concept
 ## Overview
 Gmail aplication is a electronical mail box.
 
