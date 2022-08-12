@@ -1,5 +1,5 @@
 ## Overview
-Gmail aplication is a electronical mail box.
+Gmail aplication is an electronical mail box.
 
 ![Gmail example from wiki](https://github.com/Jagodzia/technical-writing-course1-lesniewska/blob/main/Gmail_screenshot.png)
 
